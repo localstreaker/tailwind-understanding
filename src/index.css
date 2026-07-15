@@ -38,17 +38,19 @@
   --color-cream-300: #D8D6CE;
   --color-ink:       #26251e;
   --color-ink-50:    rgba(38, 37, 30, 0.5);
+  --color-purple-500: #863CEF;
+  --color-purple-600: #732CD8;
 
   /* ── Semantic — purpose-based, reference primitives ──
    * These are the tokens you use in components.
    * e.g. --color-surface → bg-surface, --color-text-primary → text-text-primary */
-  --color-surface:        var(--color-cream-50);
+  --color-surface:        var(--color-cream-200);
   --color-card:           var(--color-cream-100);
   --color-text-primary:   var(--color-ink);
   --color-text-muted:     var(--color-ink-50);
   --color-text-secondary: var(--color-gray-500);
-  --color-action-primary:          var(--color-gray-900);
-  --color-action-primary-hover:    var(--color-gray-700);
+  --color-action-primary:          var(--color-purple-500);
+  --color-action-primary-hover:    var(--color-purple-600);
   --color-action-secondary:        var(--color-cream-200);
   --color-action-secondary-hover:  var(--color-cream-300);
 

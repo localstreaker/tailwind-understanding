@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:clean": "(lsof -ti :5173; lsof -ti :5174) 2>/dev/null | sort -u | xargs kill -9 2>/dev/null; rm -rf node_modules/.vite && vite",
     "build": "vite build"
   },
   "dependencies": {

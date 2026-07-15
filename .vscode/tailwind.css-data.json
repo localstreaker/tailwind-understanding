@@ -1,0 +1,41 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": "Tailwind CSS v4 directive for defining design tokens (colors, fonts, spacing, etc.)."
+    },
+    {
+      "name": "@import",
+      "description": "Import Tailwind CSS or other stylesheets."
+    },
+    {
+      "name": "@apply",
+      "description": "Inline Tailwind utility classes into custom CSS."
+    },
+    {
+      "name": "@plugin",
+      "description": "Load a Tailwind CSS plugin."
+    },
+    {
+      "name": "@utility",
+      "description": "Define a custom Tailwind utility."
+    },
+    {
+      "name": "@variant",
+      "description": "Define a custom Tailwind variant."
+    },
+    {
+      "name": "@custom-variant",
+      "description": "Define a custom Tailwind variant with selector syntax."
+    },
+    {
+      "name": "@source",
+      "description": "Specify additional content paths for class detection."
+    },
+    {
+      "name": "@reference",
+      "description": "Import Tailwind for reference without emitting styles."
+    }
+  ]
+}
